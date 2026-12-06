@@ -79,3 +79,24 @@ The P1 lane reran arXiv, Hexagon, GitHub (repos and code), Zenodo and web search
 Leung, Chue and Zhao, *On vanishing sums and cyclic Butson matrices*, Des. Codes Cryptogr. 93 (2025) 5143–5157 (DOI 10.1007/s10623-025-01723-8), could not be read. The publisher's page requires sign-in, the author does not have access, no arXiv version exists, and Crossref and Semantic Scholar carry no abstract. Secondary descriptions say it treats Butson matrices over groups of prime order and cyclic Butson matrices of order $2p$. That is close to Theorem 2(a) with $m=p$. The paper cites it as related work without describing its content. The novelty of Theorem 2(a) for $b\ge3$ at prime $m$ is therefore unchecked against this source.
 
 Arasu, de Launey and Ma (2002), Ma and Ng (2009), and Schmidt's LNM 1797 remain unread (paywalled). They bear on the priority of the column lemma (Lemma 4.1) and of the partial AM–GM version in Proposition 6.1. Arasu's survey, Lemmas 4.8–4.10, does not contain the column lemma.
+
+## Final rescan before publication, 6 December 2026
+
+The root agent reran the searches after the candidate commit `44b8a9f`.
+
+- **arXiv**, newest first:
+  - Queries: "perfect quaternary"; "circulant" and "Butson"; "circulant complex Hadamard"; "circulant Hadamard"; "field descent" in abstracts; "quaternary sequence" with "autocorrelation" and "nonexistence".
+  - New relevant items: none. The most recent related preprints are 2611.39328 (Leung, Schmidt and Zhao, order $p^2$; odd order, so it does not bear on $h=4$) and 2511.11230 (Czifra, Matolcsi and Szöllősi). Both were already recorded above.
+- **Hexagon**, RSS feed of all deposits (50 items, through 6 December 2026):
+  - Matching items: 2612.00559 (signed Hadamard blocks, real case) and 2612.00522 (Landau–Siegel zeros).
+  - Neither bears on circulant Butson matrices. The Banica survey (2612.00493) was read earlier.
+- **GitHub repositories** ("circulant butson", "perfect quaternary", "butson hadamard", "circulant hadamard", by last update):
+  - New items: none beyond those recorded above.
+  - `TomasOrtega/circulant-Hadamard` (last push 5 December 2026) has no code hits for "butson" or "quaternary", which confirms the earlier inference that it treats only the real case.
+  - `teobanica/040` was last pushed on 5 December 2026, before the earlier read.
+- **GitHub code** ("perfect quaternary"): no relevant hits.
+- **Zenodo** ("circulant" and "Butson" or "quaternary", most recent first):
+  - Matching records: 24851265 (the Banica survey, already read), and a series of 2–3 December 2026 records on constructions of $BH(n,6)$ and $BH(38,10)$ and on 2-circulant parity.
+  - None treats circulant $BH(n,4)$.
+
+Verdict: no anticipation of Theorems 1–5 or of the results of Section 8. The four unread sources listed above remain unread.
