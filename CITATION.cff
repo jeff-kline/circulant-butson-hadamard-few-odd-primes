@@ -3,6 +3,8 @@ message: "Please cite the version DOI of the release you use."
 title: "Circulant Butson Hadamard matrices BH(n,4) with few odd prime factors"
 type: software
 version: 0.1.0
+doi: "10.5281/zenodo.24901975"
+date-released: 2026-12-06
 authors:
   - family-names: Kline
     given-names: Jeffery

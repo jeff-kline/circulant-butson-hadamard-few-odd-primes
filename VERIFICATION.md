@@ -1,8 +1,9 @@
-# Candidate verification
+# Verification
 
 **Paper.** Build with GNU make and pdfLaTeX by running `make paper` in the repository root. The build runs two TeX passes with a fixed timestamp. It fails on any LaTeX warning, overfull box or unresolved reference, and it is byte-reproducible: two consecutive builds gave the same PDF.
-- Candidate source SHA-256: `2d1d128a555f1f42a8d0df879322229fe11353a175e878c70bec94bd9a6c4618`.
-- Candidate PDF SHA-256: `1dc2e29d89e3fd122f449ae4a48d2b41e761f7c9185b838c2647914df25e3584`.
+- Source SHA-256 in the tagged release `v0.1.0`: `2d1d128a555f1f42a8d0df879322229fe11353a175e878c70bec94bd9a6c4618`.
+- PDF SHA-256 in the tagged release `v0.1.0`: `1dc2e29d89e3fd122f449ae4a48d2b41e761f7c9185b838c2647914df25e3584`.
+- After admission the default branch adds the version DOI to the title page and changes nothing else in the source. Default-branch source SHA-256: `7cafb731adf523bce672ebf9927eb4eb99b2a2c39f2ae994595aa016528b3283`. Default-branch PDF SHA-256: `28c778b7e0409eecc8538d24b307b6b5f9973eb6b7979e5be1ead74130af610d`.
 - The PDF has 26 pages, and every embedded font is Type 1.
 - The reference build used pdfTeX 1.40.22 (TeX Live 2021, MacPorts 2021.58693_2) and GNU Make 3.81.
 

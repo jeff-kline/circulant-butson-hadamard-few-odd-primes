@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.1.0 release candidate, 6 December 2026.** Independent expert review is pending. [Candidate status](ADMISSION.md)
+**Status: version 0.1.0 admitted 6 December 2026.** Independent expert review is pending. [Tagged preprint](https://github.com/jeff-kline/circulant-butson-hadamard-few-odd-primes/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24901975) · [All versions](https://doi.org/10.5281/zenodo.24901974) · [Admission record](ADMISSION.md)
 
 A perfect quaternary sequence of length $n$ is a sequence of $n$ fourth roots of unity whose periodic autocorrelation vanishes at every nonzero shift. Equivalently, it is the first row of a circulant Butson Hadamard matrix $BH(n,4)$. Such sequences exist at lengths 1, 2, 4, 8 and 16, and it is conjectured that there are no others. We prove this for every length with at most one distinct odd prime factor, and for every length $4m$ with $m$ odd.
 
@@ -50,6 +50,8 @@ Run `make paper` to rebuild the paper. Run `make verify PY=/path/to/python` to r
 
 The repository is licensed under GPL-3.0-only.
 
-## Candidate and stewardship
+## Citation
 
-Version 0.1.0 is a release candidate; no DOI has been assigned yet. [Candidate status](ADMISSION.md) · [Citation metadata](CITATION.cff) · [Corrections](CORRECTIONS.md)
+Jeffery Kline. *Circulant Butson Hadamard matrices* $BH(n,4)$ *with few odd prime factors*. Version 0.1.0, 6 December 2026. [DOI 10.5281/zenodo.24901975](https://doi.org/10.5281/zenodo.24901975)
+
+[Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
