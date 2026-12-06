@@ -17,8 +17,7 @@
 - one script whose output had trailing spaces (`largest_prime_8m.py`), with its log regenerated.
 
 **Lean.** The Lean 4 formalization of Lemma 3.2 and Steps 1–2 of Theorem 2(a) is in [`lean/`](lean/). It was developed in a separate private repository and copied here unchanged at that repository's commit `e9a0220`.
-- In that repository, GitHub Actions run 47683394145 built commit `323f7ee`. The Lean sources at `e9a0220` are identical to those at `323f7ee`; the later commits changed only documentation and the license.
-- In this repository, GitHub Actions builds the `CBH` target on every push that touches Lean inputs. `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound` for those declarations.
+- In this repository, GitHub Actions run [47686978570](https://github.com/jeff-kline/circulant-butson-hadamard-few-odd-primes/actions/runs/47686978570) built the `CBH` target at commit `e4648b1`, the commit that added `lean/`. In its log, `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound` for those declarations.
 - The main statements of Theorem 2 are stated there with `sorry`.
 
 **Manifest.** `MANIFEST.sha256` lists the SHA-256 of every tracked file except itself.
