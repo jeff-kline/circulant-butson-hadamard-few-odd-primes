@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Private candidate for author review.** Independent expert review is pending.
+**Status: version 0.1.0 release candidate, 6 December 2026.** Independent expert review is pending. [Candidate status](ADMISSION.md)
 
 A perfect quaternary sequence of length $n$ is a sequence of $n$ fourth roots of unity whose periodic autocorrelation vanishes at every nonzero shift. Equivalently, it is the first row of a circulant Butson Hadamard matrix $BH(n,4)$. Such sequences exist at lengths 1, 2, 4, 8 and 16, and it is conjectured that there are no others. We prove this for every length with at most one distinct odd prime factor, and for every length $4m$ with $m$ odd.
 
@@ -20,7 +20,7 @@ Turyn excluded the lengths $2^a$ with $a\ge5$ and the lengths $2p^e$. Bailera, B
 6. **Every length up to $10^7$ (Corollaries 8.8 and 8.9).** Propositions 8.2 and 8.6 exclude the lengths $2^a3^b5^c7^e$ with $a\ge4$ and $2^a3^b5^c11^e$ with $a\ge2$, where $b,c,e\ge2$. The second uses a new single-coset criterion at a ramified prime (Proposition 8.5). A descent count, once it succeeds, holds for all larger exponents (Lemma 8.7), so every length $2^am$ with $a\ge4$ whose odd part has at least three primes, each squared, with product at most 790, is excluded. With the theorems above, no length up to $10^7$ other than 1, 2, 4, 8 and 16 is left.
 7. **Where the method stops (Section 9).** We give explicit objects that pass every test used here.
 
-The descent lemma is Schmidt's. The way a moved prime permutes occupied cosets (Lemma 6.3) adapts Leung and Schmidt's anti-field-descent argument. The comparison at odd primes is OpenAI's, used without change. Lemma 4.8 is the cyclic case of acprk's theorem, with a short proof. The averaging step in Proposition 6.1 is the arithmetic–geometric mean bound for Cassels' function, as in Leung and Schmidt's work. Lemma 8.7 is an elementary property of multiplicative orders. The search through 6 December 2026 found no earlier statement of Theorems 1 to 5 or of the results in Section 8. [Prior-art search](audit/p1/search-log.md)
+The descent lemma is Schmidt's. The way a moved prime permutes occupied cosets (Lemma 6.3) adapts Leung and Schmidt's anti-field-descent argument. The comparison at odd primes is OpenAI's, used without change. Lemma 4.8 is the cyclic case of acprk's theorem, with a short proof. The averaging step in Proposition 6.1 is the arithmetic–geometric mean bound for Cassels' function, as in Leung and Schmidt's work. Lemma 8.7 is an elementary property of multiplicative orders. Leung, Schmidt and Zhao ([arXiv:2611.39328](https://arxiv.org/abs/2611.39328)) also combine a local ring with field descent, to classify the circulant Butson matrices of order $p^2$. The search through 6 December 2026 found no earlier statement of Theorems 1 to 5 or of the results in Section 8. [Prior-art search](audit/p1/search-log.md)
 
 ## Earlier work and scope
 
@@ -52,4 +52,4 @@ The repository is licensed under GPL-3.0-only.
 
 ## Candidate and stewardship
 
-Version 0.1.0 is prepared for private review. [Candidate status](ADMISSION.md) · [Citation metadata](CITATION.cff) · [Corrections](CORRECTIONS.md)
+Version 0.1.0 is a release candidate; no DOI has been assigned yet. [Candidate status](ADMISSION.md) · [Citation metadata](CITATION.cff) · [Corrections](CORRECTIONS.md)
