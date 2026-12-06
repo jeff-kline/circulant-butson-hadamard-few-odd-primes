@@ -1,0 +1,22 @@
+lengths n <= 10^7 by shape, columns a = 0..6, >=7
+m=1    1 1 1 1 1 1 1 17 total 24
+once   4997542 2498271 1248779 624141 311896 155825 77828 77436 total 9991718
+pe     533 406 312 240 183 140 109 354 total 2277
+two    1366 980 700 494 351 249 170 304 total 4614
+three  558 342 208 124 69 35 17 14 total 1367
+region a >= 3, two or more odd primes all squared: 1827
+two primes, a >= 4: first Theorem 3 case met: {"ii": 1040, "iii": 17, "v": 17}
+two primes, a >= 4, no case met: 0
+three or more primes, a >= 4, n <= 10^6: [176400, 352800, 435600, 529200, 608400, 705600, 853776, 871200, 882000]
+three or more primes, a >= 4, 10^6 < n <= 10^7: 126
+three or more primes, a >= 4: Prop 8.2 (a=4): 16*3^b*5^c*7^e | n <= 10^6 | 3
+three or more primes, a >= 4: Prop 8.2 (a=4): 16*3^b*5^c*7^e | n > 10^6 | 9
+three or more primes, a >= 4: Prop 8.2 (a=5): 32*3^b*5^c*7^e | n <= 10^6 | 1
+three or more primes, a >= 4: Prop 8.2 (a=5): 32*3^b*5^c*7^e | n > 10^6 | 8
+three or more primes, a >= 4: Prop 8.2 (a>=6): 2^a*3^b*5^c*7^e | n <= 10^6 | 1
+three or more primes, a >= 4: Prop 8.2 (a>=6): 2^a*3^b*5^c*7^e | n > 10^6 | 11
+three or more primes, a >= 4: Prop 8.6: 2^a*3^b*5^c*11^e | n <= 10^6 | 2
+three or more primes, a >= 4: Prop 8.6: 2^a*3^b*5^c*11^e | n > 10^6 | 14
+three or more primes, a >= 4: no written proof | n > 10^6 | 84
+three or more primes, a >= 4: single descent (608400, 853776) | n <= 10^6 | 2
+608400: 13 descends, capacity 8/5 > 168/169; 853776: 7 descends, |S| <= 4

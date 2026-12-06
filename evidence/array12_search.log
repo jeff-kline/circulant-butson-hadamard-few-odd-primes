@@ -1,0 +1,7 @@
+G = C_2 x C_2: 16 perfect quaternary arrays with identity entry 1; example [0, 2, 0, 0]
+G = C_2 x C_4: 224 perfect quaternary arrays with identity entry 1; example [0, 1, 3, 2, 1, 1, 0, 0]
+G = C_2 x C_2 x C_2: 224 perfect quaternary arrays with identity entry 1; example [0, 2, 3, 1, 1, 1, 0, 0]
+G = C_8: 32 perfect quaternary arrays with identity entry 1; example [0, 1, 2, 0, 2, 1, 0, 0]
+G = C_12: 0 perfect quaternary arrays with identity entry 1; example None
+G = C_2 x C_6: 0 perfect quaternary arrays with identity entry 1; example None
+G = C_2 x C_2 x C_3: 0 perfect quaternary arrays with identity entry 1; example None

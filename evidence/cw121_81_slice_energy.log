@@ -1,0 +1,6 @@
+911 and 318917: reciprocal exceptions; both difference-rank tests apply
+trace row: norm 81; 120 zero sidelobes; 11 occupied slices
+primitive energy, original: [30, 90, 66, 90, 90, 90, 66, 66, 66, 90, 66]
+primitive energy, dilated:  [30, 66, 90, 66, 66, 66, 90, 90, 90, 66, 90]
+t=3: singleton fraction = 1/27
+primitive energy / full slice capacity: 530/729 (center), 676/729 (each other); available after projection reserve: 120/121

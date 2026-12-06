@@ -1,0 +1,170 @@
+% W1.tex -- drop-in LaTeX for the four \review markers on Lemmas openai,
+% dyadic, odddescent and quarter.  Uses the macros of paper/main.tex.
+% New labels: cor:openai, lem:step, lem:residue.  Status of each block:
+% see W1-notes.md.
+
+% =====================================================================
+% TASK 1.  Replaces the statement of Lemma~\ref{lem:openai} (main.tex
+% lines 157--159) and the \review marker after it (line 161).  The
+% sentence before the lemma ("The following is the odd-prime
+% comparison ...") stays.
+% =====================================================================
+
+\begin{lemma}[{\cite[Lemma~3.1]{openai}}]\label{lem:openai}
+Let $p$ be a prime, $L$ a positive integer prime to $p$, $\eta$ a primitive $L$-th root of unity, and $\cO$ the localization of $\Z[\eta]$ at a maximal ideal containing $p$. Let $e\ge1$, and let $x,y\in\cO[C_{p^e}]$ satisfy $xy=p^eb$ with $b\in\cO^\times$. Let $\rho$ be a primitive $p$-th root of unity, and let $\chi_\rho$ and $\chi_1$ be the characters of $C_{p^e}$ sending a fixed generator to $\rho$ and to $1$. Then $\chi_\rho(x)/\chi_1(x)$ and $\chi_\rho(y)/\chi_1(y)$ are units of $\cO[\rho]$ with residue $1$ at its maximal ideal.
+\end{lemma}
+
+The $p$-adic valuation of the scalar must equal the exponent of the cyclic group; for larger valuations the conclusion fails~\cite[Remark~3.2]{openai}. We use the lemma in the following form, as in~\cite[Proposition~3.4]{openai}.
+
+\begin{corollary}\label{cor:openai}
+Let $p,L,\eta,\rho$ be as in Lemma~\ref{lem:openai}, and let $x,y\in\Z[\eta][C_{p^e}]$ satisfy $xy=s$ for a rational integer $s$ with $v_p(s)=e$. In every number field containing $\eta$ and $\rho$, the quotient $\chi_\rho(x)/\chi_1(x)$ is a unit of residue $1$ at every prime above $p$.
+\end{corollary}
+
+\begin{proof}
+Let $\mathfrak P$ be such a prime. Then $\mathfrak P\cap\Z[\eta]$ is a maximal ideal containing $p$. The localization $\cO$ there lies in the local ring at $\mathfrak P$, and $s/p^e\in\cO^\times$. By Lemma~\ref{lem:openai} the quotient is a unit of $\cO[\rho]$ congruent to $1$ modulo $\rho-1$. Since $(\rho-1)^{p-1}$ is $p$ times a unit, $\rho-1\in\mathfrak P$.
+\end{proof}
+
+% --- Task 1, wording at the four uses (optional; the mathematics is
+% --- unchanged, these sentences name eta and s explicitly).
+%
+% Theorem 2(a), Step 3: replace "Apply Lemma~\ref{lem:openai} on the
+% full cyclic Sylow ... equal to the Sylow exponent." by:
+%   Apply Corollary~\ref{cor:openai} on the full cyclic Sylow subgroup $C_{p^e}$, $p^e\parallel m$, at $Z=1$ and at $Z=-1$, with $\eta$ of order $2^b\prod_{p'\in I\setminus\{p\}}p'$ and $s=2m$.
+%
+% Theorem 2(b): replace "apply Lemma~\ref{lem:openai} on the cyclic
+% Sylow ... the required $p$-adic valuation." by:
+%   apply Corollary~\ref{cor:openai} on the cyclic Sylow $p$-subgroup at the frequencies $k$ and $0$, with $\eta$ of order $4\prod_{p'\in I\setminus\{p\}}p'$ and $s=4m$.
+%
+% Proposition 217800, Step 1: replace "Lemma~\ref{lem:openai} on the
+% full $C_{25}$ gives ... of $5$-adic valuation $2$." by:
+%   Corollary~\ref{cor:openai} on the full $C_{25}$, with $\eta=\zeta_{8\cdot9\cdot121}$ and $s=n$, $v_5(n)=2$, gives $R=X_\beta/X_1$ a unit of residue $1$ at each place above $5$.
+%
+% Lemma transfer (a): replace "gives elements of $\cO[C_{q^f}]$, where
+% ... Lemma~\ref{lem:openai} makes $R$" by:
+%   gives elements of $\Z[\zeta_{n/q^f}][C_{q^f}]$ with product $n$, and $v_q(n)=f$. If $\beta=1$ then $R=1$; otherwise Corollary~\ref{cor:openai} makes $R$
+
+% --- Task 1, related fix in the proof of Lemma~\ref{lem:descent}
+% --- (main.tex line 172).  The exponent sum is not ell modulo n when
+% --- ell=2.  Replace "The exponent sum $\sum_{s<\ell}(1+n/\ell)^s$ is
+% --- congruent to $\ell$ modulo $n$, which forces $\varepsilon^\ell=1$." by:
+%   Write $\varepsilon=\zeta_n^c$. Since $\ell^2\mid n$, the exponent sum $S=\sum_{s<\ell}(1+n/\ell)^s$ is $\ell+\binom\ell2 n/\ell$ modulo $n$. For odd $\ell$ this is $\ell$, so $\varepsilon^\ell=1$. For $\ell=2$ it is $2+n/2$, and $\gcd(2+n/2,n)=2$ because $8\mid n$; so $n/2\mid c$ and $\varepsilon=\pm1$.
+
+
+% =====================================================================
+% TASK 2.  Insert Lemma~\ref{lem:step} before Lemma~\ref{lem:dyadic}
+% (main.tex line 280), and replace the sketch proof of
+% Lemma~\ref{lem:dyadic} (lines 284--286) and the \review marker
+% (line 288) by the proof below.  The statement of
+% Lemma~\ref{lem:dyadic} is unchanged.
+% =====================================================================
+
+The descent steps below act on a single coset, so the group and the field shrink while the norm stays $n$. Lemma~\ref{lem:descent} does not cover this directly, since it assumes $X\overline X$ equals the order of the group.
+
+\begin{lemma}[One descent step]\label{lem:step}
+Let $m=2^jp^k$ with $j\ge2$ and $k\ge1$, and let $\ell\in\{2,p\}$ with $\ell^2\mid m$, where $j\ge3$ if $\ell=2$. Let $b$ be a quaternary row on $C_m=\langle g\rangle$, and suppose its value $Y=\sum_tb_t\zeta_m^t$ satisfies $Y\overline Y=N$ for a positive integer $N$ with no prime factor other than $2$ and $p$. Suppose that $\sigma:\zeta_m\mapsto\zeta_m^{1+m/\ell}$ fixes every prime of $\Q(\zeta_m)$ above $2$ and above $p$. Then for some $r$ the quaternary row $b'_s=b_{r+\ell s}$ on $\langle g^\ell\rangle\cong C_{m/\ell}$ satisfies $\sum_sb'_s\zeta_{m/\ell}^s=\zeta_m^{-r}Y$.
+\end{lemma}
+
+\begin{proof}
+The ideal $(Y)$ is a product of primes above $2$ and $p$, all fixed by $\sigma$, so $\varepsilon=\sigma(Y)/Y$ is a unit. Complex conjugation commutes with every automorphism $\tau$ of $\Q(\zeta_m)$, so $|\tau(Y)|^2=|\tau\sigma(Y)|^2=N$, and every conjugate of $\varepsilon$ has modulus $1$. By Lemma~\ref{lem:kron}, $\varepsilon=\zeta_m^c$ for some $c$. Since $\sigma^\ell=1$, $\prod_{t<\ell}\sigma^t(\varepsilon)=1$, that is, $m\mid cS$ with $S=\sum_{t<\ell}(1+m/\ell)^t$. As $\ell^2\mid m$, $S\equiv\ell+\binom\ell2m/\ell\pmod m$. For $\ell=p$ this is $p$, so $\varepsilon^p=1$. For $\ell=2$ it is $2+m/2=2(1+m/4)$, where $1+m/4$ is odd and prime to $p$; so $\gcd(S,m)=2$, $m/2\mid c$ and $\varepsilon=\pm1$. In both cases $\varepsilon\in\mu_\ell$.
+
+The field $\Q(\zeta_{m/\ell})$ is fixed by $\sigma$ and contains $i$, because $4\mid m/\ell$. Since $\ell\mid m/\ell$, the powers $1,\zeta_m,\dots,\zeta_m^{\ell-1}$ form a basis of $\Q(\zeta_m)$ over it. Write $Y=\sum_{r<\ell}\zeta_m^rY_r$ with $Y_r=\sum_sb_{r+\ell s}\zeta_{m/\ell}^s\in\Q(\zeta_{m/\ell})$. Then $\sigma(\zeta_m)=\rho\zeta_m$ with $\rho=\zeta_m^{m/\ell}$ of order $\ell$, and $\sigma(Y)=\varepsilon Y$ gives $(\rho^r-\varepsilon)Y_r=0$ for every $r$. Exactly one $r$ has $\rho^r=\varepsilon$, and $Y\ne0$, so $Y=\zeta_m^rY_r$.
+\end{proof}
+
+The new row is again quaternary, its faithful value again has squared modulus $N$, and $N$ has the same prime factors, so Lemma~\ref{lem:step} can be applied again at level $m/\ell$ whenever $\sigma$ fixes the relevant primes there. Whether it does depends only on $j$ and $k$; see the proofs of Lemmas~\ref{lem:dyadic} and~\ref{lem:odddescent}.
+
+% (statement of Lemma~\ref{lem:dyadic} unchanged)
+
+\begin{proof}[Proof of Lemma~\ref{lem:dyadic}]
+Note $B\ge2$. Suppose $a>B$. Starting with $h$ and its value at $\zeta_n$, apply Lemma~\ref{lem:step} with $\ell=2$ and $N=n$ at the levels $m=2^jp^e$ for $j=a,a-1,\dots,B+1$; each such $j$ is at least $3$. Identify $\mathrm{Gal}(\Q(\zeta_m)/\Q)$ with $(\Z/2^j)^\times\times(\Z/p^e)^\times$. Then $\sigma=(1+2^{j-1},1)$. It fixes $\zeta_{p^e}$, so it lies in the inertia group of $2$ and fixes the primes above $2$. The decomposition group of $p$ is $\langle p\rangle\times(\Z/p^e)^\times$. Put $q=p$ if $p\equiv1\pmod4$ and $q=p^2$ otherwise, so $v_2(q-1)=B$. Since $q^{2^t}+1\equiv2\pmod4$, $v_2(q^{2^t}-1)=B+t$ for $t\ge0$, and $t=j-1-B$ gives $q^{2^t}\equiv1+2^{j-1}\pmod{2^j}$. So $\sigma$ fixes the primes above $p$. This condition depends only on $j$, so it holds at every level of the chain, and the norm stays $n$ throughout.
+
+After $a-B$ steps we have a quaternary row $c$ on $C_{h_0}$, $h_0=2^Bp^e$, whose value $Y$ at $\zeta_{h_0}$ has $|Y|^2=n$. For $\tau\in\mathrm{Gal}(\Q(\zeta_{h_0})/\Q(i))$, $|\tau(Y)|^2=\tau(n)=n$, and since $4\mid h_0$ these are the values of $c$ at $\varphi(h_0)/2$ distinct characters of $C_{h_0}$. Parseval on $C_{h_0}$ gives $n\varphi(h_0)/2\le h_0\sum_t|c_t|^2=h_0^2$. With $\varphi(h_0)/2=2^{B-2}p^{e-1}(p-1)$ this reads $2^{a-B}(p-1)\le4p$. Since $4p/(p-1)\le6$, $a\le B+2$.
+\end{proof}
+
+
+% =====================================================================
+% TASK 3.  Replaces the statement of Lemma~\ref{lem:odddescent}
+% (main.tex lines 290--292) and the \review marker (line 294).
+% Changes: hypothesis a>=2 added; "any combination" made precise;
+% both conclusions proved in a slightly stronger form.
+% =====================================================================
+
+\begin{lemma}[Odd descent]\label{lem:odddescent}
+Let $a\ge2$ and $e\ge2$, put $w=v_p(2^{p-1}-1)$, and let $B$ be as in Lemma~\ref{lem:dyadic}. A step from level $2^jp^k$ to $2^{j-1}p^k$ is \emph{available} if $j>B$; a step to $2^jp^{k-1}$ is \emph{available} if $k>w$. Suppose a sequence of available steps leads from $n=2^ap^e$ to a level $h_0=2^jp^k$ with $j\ge2$ and $k\ge1$, and put $M=n/h_0$. Then
+\[
+  M(p-1)\le\frac{4(p^2-1)}p;\qquad\text{in particular } M(p-1)<4p.
+\]
+If $w=1$, then $p^{e-2}(p-1)<4$.
+\end{lemma}
+
+\begin{proof}
+We show that each available step satisfies the hypotheses of Lemma~\ref{lem:step} at its level, with $N=n$. The current row is quaternary and its faithful value has squared modulus $n$. Since $j$ never increases and ends at least $2$, every level has $j\ge2$, and a dyadic step has $j>B\ge2$. For a dyadic step, $\sigma$ fixes the primes above $2$ and $p$ by the proof of Lemma~\ref{lem:dyadic}, which used only $j>B$. For an odd step at $m=2^jp^k$, $k>w\ge1$ gives $p^2\mid m$. Identify $\mathrm{Gal}(\Q(\zeta_m)/\Q)$ with $(\Z/2^j)^\times\times(\Z/p^k)^\times$; then $\sigma=(1,1+m/p)$ fixes $\zeta_{2^j}$, so it lies in the inertia group of $p$. The decomposition group of $2$ is $(\Z/2^j)^\times\times\langle2\rangle$. Since $v_p(2^{\ord_p(2)}-1)=w$, order lifting gives $\ord(2\bmod p^k)=\ord_p(2)\,p^{\max(0,k-w)}$, which is divisible by $p$ because $k>w$. So $\langle2\rangle$ contains the subgroup of order $p$ of the cyclic group $(\Z/p^k)^\times$, which consists of the residues $\equiv1\pmod{p^{k-1}}$ and contains $1+m/p$. Hence $\sigma$ fixes the primes above $2$.
+
+The steps therefore end with a quaternary row $c$ on $C_{h_0}$, the translate of the restriction of $h$ to a coset of the subgroup of index $M$, whose value at $\zeta_{h_0}$ and its $\varphi(h_0)/2$ conjugates over $\Q(i)$ all have squared modulus $n$. Let $K$ be the subgroup of order $p$ of $C_{h_0}$. The characters trivial on $K$ are not faithful. Their values are the transform of the projection of $c$ to $C_{h_0}/K$, whose coefficients are sums of $p$ fourth roots of unity, hence $\equiv1\pmod\pi$ and nonzero. By Parseval on $C_{h_0}/K$ they contribute at least $(h_0/p)^2$. Parseval on $C_{h_0}$ gives $n\varphi(h_0)/2+(h_0/p)^2\le h_0^2$. Since $\varphi(h_0)/2=h_0(p-1)/(4p)$, dividing by $h_0^2$ gives $M(p-1)/(4p)\le1-1/p^2$.
+
+If $w=1$, the $e-1$ odd steps from $k=e$ down to $k=1$ are available, with $h_0=2^ap$ and $M=p^{e-1}$. Then $p^{e-1}(p-1)\le4(p^2-1)/p<4p$.
+\end{proof}
+
+% --- Task 3, related fix in the proof of Theorem~\ref{th:single}
+% --- (main.tex line 313).  Lemmas fourterm and odddescent need a>=2.
+% --- Replace "Lemma~\ref{lem:primeonce} handles $e=1$; let $e\ge2$, and
+% --- let $f=\ord_p(2)$." by:
+%   Lemma~\ref{lem:primeonce} handles $e=1$; let $e\ge2$. Odd $n$ is impossible. If $a=1$, Lemma~\ref{lem:column} gives $p^{e-1}\le4$, so $p=3$ and $e=2$, and Lemma~\ref{lem:compress} gives $3\le1$. So let $a\ge2$ and $f=\ord_p(2)$.
+%
+% --- The three uses in that proof are then covered as follows (no
+% --- change of wording needed):
+%   3136: $w=v_7(63)=1$, $e=2$, and $p^{e-2}(p-1)=6$.
+%   even f, $5\le p\le32$: $w=1$, one odd step, $M=p$, $p(p-1)<4p$ fails.
+%   $p=3$, $a=4$: $B=3<4$ and $w=1<e$; one dyadic and one odd step, in
+%   either order, end at $h_0=2^3 3^{e-1}$ with $M=6$, and $12<12$ fails.
+
+
+% =====================================================================
+% TASK 4.  Insert Lemma~\ref{lem:residue} before Lemma~\ref{lem:quarter}
+% (main.tex line 330), replace the proof of Lemma~\ref{lem:quarter}
+% (lines 334--336) and remove the \review marker (line 338).
+% =====================================================================
+
+\begin{lemma}[Dyadic residues]\label{lem:residue}
+Let $d=2^a$ with $a\ge2$, let $G$ be a finite abelian group of odd order, and let $b\in\Z[i][C_d\times G]$ have all coefficients in $\mu_4$. Let $\chi$ be a nonprincipal character of $G$, $z=\zeta_d$, $K=\Q(z,\chi)$, and $Y_k=b(z^k,\chi)$ for $k\in C_d$. Suppose $Y_k\overline{Y_k}=N$ for every $k$, where $N$ is a positive integer with $2^{a+1}\nmid N$. Then for every $k$ the quotient $Y_{k+d/4}/Y_k$ is a unit of residue $1$ at every prime of $K$ above $2$.
+\end{lemma}
+
+\begin{proof}
+Fix a prime of $K$ above $2$, let $\cO$ be its local ring, and let $v$ be its valuation with $v(2)=1$, extended to an algebraic closure of the completion. Put $c_j=\sum_{x\in G}b_{j,x}\chi(x)$. Every element of $\mu_4$ is $\equiv1\pmod\pi$ and $\sum_x\chi(x)=0$, so $c_j\in\pi\cO$. Fix $k$ and put
+\[
+  F=\pi^{-1}\sum_jc_jz^{kj}Z^j,\qquad G'=\overline\pi^{-1}\sum_j\overline{c_j}\,z^{-kj}Z^{-j}\qquad\text{in }\cO[C_d].
+\]
+Then $F(z^l)=Y_{k+l}/\pi$ and $G'(z^l)=\overline{Y_{k+l}}/\overline\pi$, so $F(z^l)G'(z^l)=N/2$ for every $l$. Evaluation at the $d$-th roots of unity is injective on $K[C_d]$, so $FG'=N/2$.
+
+Put $T=Z-1$ and $R=(1+T)^d-1$, so that $\cO[C_d]=\cO[T]/(R)$. Let $f=\sum_{j<d}f_jT^j$ and $g=\sum_{j<d}g_jT^j$ be the representatives of $F$ and $G'$ of degree less than $d$. Since $R$ is monic, $fg-N/2=RQ$ with $Q\in\cO[T]$. For a polynomial $\sum_ju_jT^j$ over the completion put $W=\min_j(v(u_j)+j/4)$. The substitution $T=2^{1/4}T'$ turns $W$ into the least valuation of the coefficients, which is multiplicative by Gauss's lemma, so $W$ is multiplicative. For $1\le j\le d$ the coefficient $\binom dj=\frac dj\binom{d-1}{j-1}$ has valuation $a-v_2(j)$, because $\binom{2^a-1}{j-1}$ is odd. With $t=v_2(j)$ we have $j\ge2^t$ and $2^t/4-t\ge-1$, so $W(R)\ge a-1$. Hence
+\[
+  W(f)+W(g)=W(N/2+RQ)\ge\min\bigl(v(N/2),\,a-1\bigr)=v(N/2),
+\]
+because $W(Q)\ge0$ and $v(N)\le a$. On the other hand $W(f)\le v(f_0)$, $W(g)\le v(g_0)$, and $f_0g_0=F(1)G'(1)=N/2$. So $W(f)=v(f_0)$, that is, $v(f_j/f_0)\ge-j/4$ for every $j$, and likewise for $g$.
+
+Let $\zeta=z^{d/4}$, so $\zeta\in\{\pm i\}$ and $v(\zeta-1)=1/2$. Then
+\[
+  \frac{Y_{k+d/4}}{Y_k}=\frac{f(\zeta-1)}{f(0)}=1+\sum_{j\ge1}\frac{f_j}{f_0}(\zeta-1)^j,
+\]
+and the term of index $j$ has valuation at least $j/4>0$. So the quotient is integral with residue $1$. The same holds for $g(\zeta-1)/g(0)$, which is its inverse because $FG'$ is constant. Hence it is a unit.
+\end{proof}
+
+A perfect quaternary row $h$ of length $2^am$, $m$ odd and $a\ge2$, satisfies the hypotheses with $N=n$ for every nonprincipal character $\chi$ of $C_m$. So $X_{k+d/4}/X_k$ is a unit of residue $1$ at every prime above $2$, in every field containing $z$ and the values of $\chi$. No condition on the action of Galois automorphisms on the dyadic primes is needed.
+
+% (statement of Lemma~\ref{lem:quarter} unchanged)
+
+\begin{proof}[Proof of Lemma~\ref{lem:quarter}]
+The automorphism $\sigma$ fixes $z$, $i$ and the values of $\beta$, and sends $\alpha(x)$ to $\rho^x\alpha(x)$ for a primitive $p$-th root of unity $\rho$. So it multiplies $P_t(z^l)$ by $\rho^t$, and $\sigma(X_l)=\rho^tX_l$ when $l\in S_t$. Let $k\in S_r$ and $k+d/4\in S_{r'}$. By Lemma~\ref{lem:residue} with $b=h$, $G=C_{p^e}\times C_u$, $\chi=\alpha\beta$ and $N=n$, the quotient $R=X_{k+d/4}/X_k$ is a unit of residue $1$ at every prime of $L$ above $2$. Since $\sigma$ permutes these primes, $\sigma(R)$ also has residue $1$ at each of them, and so does $\sigma(R)/R=\rho^{r'-r}$. If $r'\ne r$, then $1-\rho^{r'-r}$ divides $p$, a unit at $2$. Hence $r'=r$, so $S_r+d/4\subseteq S_r$, with equality because both sets have the same size.
+\end{proof}
+
+% --- Task 4, citations elsewhere (wording only):
+% Proposition~\ref{prop:oneway}, "Closing": replace "(proof of
+%   Lemma~\ref{lem:quarter})" by "(Lemma~\ref{lem:residue}, with $a=3$ and
+%   $N=n$)".  The next sentence ("Hence so does its image under
+%   $\sigma$") is then justified at every dyadic place, although $\sigma$
+%   moves them there.
+% Proposition~\ref{prop:217800}, Step 1: replace "by the proof of
+%   Lemma~\ref{lem:quarter}" by "by Lemma~\ref{lem:residue}".
+% Proposition~\ref{prop:217800}, Step 4: replace "by the dyadic residue
+%   lemma" by "by Lemma~\ref{lem:residue} applied to $b$, which needs
+%   $|Y|^2=8712$ at all eight dyadic frequencies for the fixed odd
+%   character" -- see W1-notes.md, Task 4, item (d).

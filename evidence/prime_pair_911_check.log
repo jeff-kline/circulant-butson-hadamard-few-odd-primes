@@ -1,0 +1,13 @@
+n = 675277191693534152
+p mod 8 = 5 ; q mod 4 = 3 ; -q mod 8 = 1
+both congruences: q^(p-1) = 1 mod p^2: True ; p^(q-1) = 1 mod q^2: True
+d = ord_p(q) = 24532 ; h = 13
+2^(p-1) mod p^2 = 33008547335
+ord_{q^2}(2) = 82901 ; divisible by p: False
+C = 9482.848536825577 < 9483: True
+t_max = 67
+max right side, t<=33 : 819041.386998364
+min left side, 34<=t<=67: 834001.6923076923
+q^2 = 829921
+admissible t: []
+ALL CHECKS PASS

@@ -1,0 +1,21 @@
+d=16: 245 two-prime candidates, all have a descent.
+  n=7056, descending primes [7]
+  n=17424, descending primes [3]
+  0 labeled shift-invariant partitions below half per bin; 0 pass pointwise zeros.
+d=32: 174 two-prime candidates, all have a descent.
+  n=14112, descending primes [7]
+  n=34848, descending primes [3]
+  1680 labeled shift-invariant partitions below half per bin; 0 pass pointwise zeros.
+q=7: Fermat quotients mod q for bases 2 and 5: [2, 6]
+q=11: Fermat quotients mod q for bases 2 and 5: [5, 7]
+q=13: Fermat quotients mod q for bases 2 and 5: [3, 1]
+q=17: Fermat quotients mod q for bases 2 and 5: [13, 12]
+q=19: Fermat quotients mod q for bases 2 and 5: [3, 12]
+q=23: Fermat quotients mod q for bases 2 and 5: [17, 14]
+d=64: bin size 24, internal weights 7/2, 17/4
+d=64: bin size 24, internal weights 7/2, 17/4
+d=64: bin size 16, internal weights 4
+13²·1093²: common negative exponent for 2 is 546; ord_1093(13)=39, ord_(1093²)(13)=42627.
+217800: one full dyadic support has mass 16/11 > 8/9; two parity supports are necessary.
+Binary projector has 80 nonzero coefficients and squares to itself. Delta passes the active identity.
+Prior array: 330 nonzero mask sites per residue; (1+J3) kills all three masks.

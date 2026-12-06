@@ -1,0 +1,36 @@
+R_max = 790 ; supports: 31
+105 (3, 5, 7) Proposition 8.2
+165 (3, 5, 11) Proposition 8.6
+195 (3, 5, 13) descending [5, 13] M = 65 ratio 8
+231 (3, 7, 11) a=4: 7 descends, |S| <= 4.310204081632653 ; a>=5: M=14, ratio 20/11
+255 (3, 5, 17) descending [5, 17] M = 85 ratio 32/3
+273 (3, 7, 13) descending [7, 13] M = 91 ratio 12
+285 (3, 5, 19) descending [5, 19] M = 95 ratio 12
+345 (3, 5, 23) descending [3, 5, 23] M = 345 ratio 44
+357 (3, 7, 17) descending [7, 17] M = 119 ratio 16
+385 (5, 7, 11) descending [7, 11] M = 77 ratio 12
+399 (3, 7, 19) descending [19] M = 19 ratio 18/7
+429 (3, 11, 13) descending [13] M = 13 ratio 20/11
+435 (3, 5, 29) descending [3, 5, 29] M = 435 ratio 56
+455 (5, 7, 13) descending [7, 13] M = 91 ratio 72/5
+465 (3, 5, 31) descending [31] M = 31 ratio 4
+483 (3, 7, 23) descending [7, 23] M = 161 ratio 22
+555 (3, 5, 37) descending [5, 37] M = 185 ratio 24
+561 (3, 11, 17) descending [17] M = 17 ratio 80/33
+595 (5, 7, 17) descending [7, 17] M = 119 ratio 96/5
+609 (3, 7, 29) descending [29] M = 29 ratio 4
+615 (3, 5, 41) descending [3, 41] M = 123 ratio 16
+627 (3, 11, 19) descending [2, 19] M = 38 ratio 60/11
+645 (3, 5, 43) descending [43] M = 43 ratio 28/5
+651 (3, 7, 31) descending [31] M = 31 ratio 30/7
+663 (3, 13, 17) descending [13, 17] M = 221 ratio 32
+665 (5, 7, 19) descending [19] M = 19 ratio 108/35
+705 (3, 5, 47) descending [3, 5, 47] M = 705 ratio 92
+715 (5, 11, 13) descending [11, 13] M = 143 ratio 24
+741 (3, 13, 19) descending [19] M = 19 ratio 36/13
+759 (3, 11, 23) descending [3, 23] M = 69 ratio 10
+777 (3, 7, 37) descending [7, 37] M = 259 ratio 36
+{'family': 2, 'joint': 28, 'split': 1}
+smallest joint-descent ratio: 20/11
+lengths n <= 10^7 by a: {4: 69, 5: 35, 6: 17, '>=7': 14} total 135
+ALL CHECKS PASS

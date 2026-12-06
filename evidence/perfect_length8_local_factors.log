@@ -1,0 +1,5 @@
+Gauss weight of (1+T)^8-1 = 4, attained in degrees [4, 8]
+2U and 2V each have norm 4. (2-2i)UV is quaternary with all seven sidelobes zero.
+C8 x C3 x C5: all 120 Gaussian correlations checked; identity = 405000.
+Maximum coefficient l1 = 675; quaternary fiber size = 3375.
+The p-edge multiplier at primitive frequency has fourth power -1, so fails residue 1 above 3.

@@ -1,0 +1,10 @@
+CW(121,81): primes of Q(zeta_121) above 3 <-> t in (Z/121)^*/<3>; a_t = v(A(w^t))
+ orbit over Q: a_j = [4, 1, 2, 1, 3, 2, 2, 2, 2, 1, 3], osc = 3
+   v_Q(x_r)      = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   v_Q(x_r xbar_r) = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]  (Lemma C bound: >= 1)
+ orbit over Qbar: a_j = [2, 2, 2, 3, 1, 0, 3, 2, 3, 1, 2], osc = 3
+   v_Qbar(x_r)      = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   v_Qbar(x_r xbar_r) = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]  (Lemma C bound: >= 1)
+ all 11 slices nonzero; f = 4
+top 318917-step, mover 911: lower bound on occupied cosets 79641.5; q = 911, q^2 = 829921; needs mean osc >= 1.6561 (window: extreme orbits forced)
+top 911-step, mover 318917: lower bound on occupied cosets 227.5; q = 318917, q^2 = 101708052889; needs mean osc >= 0.4277 (no window)

@@ -1,0 +1,26 @@
+n=1800
+  p=3 descent=True mass=4/5 cap=8/9 self-conjugate d0=4 exclusion=False
+  p=5 descent=True mass=4/3 cap=24/25 self-conjugate d0=0 exclusion=True
+n=8712
+  p=3 descent=True mass=10/11 cap=8/9 self-conjugate d0=4 exclusion=True
+  p=11 descent=False mass=10/3 cap=120/121 self-conjugate d0=36 exclusion=True
+n=88200
+  p=3 descent=False mass=24/35 cap=8/9 self-conjugate d0=196 exclusion=False
+  p=5 descent=False mass=8/7 cap=24/25 self-conjugate d0=0 exclusion=False
+  p=7 descent=True mass=8/5 cap=48/49 self-conjugate d0=8 exclusion=True
+n=217800
+  p=3 descent=True mass=8/11 cap=8/9 self-conjugate d0=4 exclusion=False
+  p=5 descent=False mass=40/33 cap=24/25 self-conjugate d0=0 exclusion=False
+  p=11 descent=False mass=8/3 cap=120/121 self-conjugate d0=36 exclusion=False
+n=426888
+  p=3 descent=False mass=60/77 cap=8/9 self-conjugate d0=196 exclusion=False
+  p=7 descent=True mass=20/11 cap=48/49 self-conjugate d0=968 exclusion=True
+  p=11 descent=False mass=20/7 cap=120/121 self-conjugate d0=36 exclusion=False
+n=117812662204232
+  p=1093 descent=False mass=1916460/3511 cap=1194648/1194649 self-conjugate d0=0 exclusion=False
+  p=3511 descent=False mass=1916460/1093 cap=12327120/12327121 self-conjugate d0=8 exclusion=False
+Direct new tests only: 426 rows; 424 excluded; surviving [217800, 1960200]
+After allowing repeated descent on one coset: 425 of 426 excluded; surviving [217800]
+217800 block weights per parity: [1, 4, 10, 40] ; occupied counts: [44, 44, 22] of 110
+All 24 residue/parity/conductor block energies checked for each primitive C3 mode.
+The explicit aggregate witness fails an individual 11-column test: E=6480 is 1 mod 11.

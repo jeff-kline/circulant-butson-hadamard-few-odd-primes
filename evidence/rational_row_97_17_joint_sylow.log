@@ -1,0 +1,8 @@
+32 frequency entries: scalar norms, common augmentation and all rectangles passed.
+Both parallel edges at each of 8 frequencies reduce to 1 at all 4 places of their own prime.
+Exact foreign valuations: -20 over 17 for the 97-edge at k=1; -4 over 97 for the 17-edge at k=2.
+All 13192 quotient coefficients checked in 32 symmetry classes: odd, Gaussian integral, and liftable.
+Maximum coefficient l1: 99185884794348551896124210140073388436225
+Fiber size: 1489164778949763776082366327711888061907716461684461423839267638989419412161649
+C_(97^10) symbolic lift: CRT congruences and coefficient denominator bounds passed.
+C_(17^50) symbolic lift: CRT congruences and coefficient denominator bounds passed.

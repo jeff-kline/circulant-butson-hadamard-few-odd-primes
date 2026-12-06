@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the version DOI of the release you use."
+title: "Circulant Butson Hadamard matrices BH(n,4) with few odd prime factors"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+license: GPL-3.0-only
+repository-code: "https://github.com/jeff-kline/circulant-butson-hadamard-few-odd-primes"
+abstract: >-
+  A perfect quaternary sequence, equivalently the first row of a circulant
+  Butson Hadamard matrix BH(n,4), is known at lengths 1, 2, 4, 8 and 16, and it
+  is conjectured that there are no others. The paper proves this for every
+  length with at most one distinct odd prime factor and for every length 4m
+  with m odd. Further results, under arithmetic conditions on the primes,
+  exclude many lengths with two or more odd prime factors; together they prove
+  the conjecture for every length up to ten million.
+keywords:
+  - butson-hadamard
+  - hadamard-matrices
+  - circulant
+  - perfect-sequences
+  - quaternary

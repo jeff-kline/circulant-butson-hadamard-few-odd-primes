@@ -1,0 +1,7 @@
+64: 6561 labeled orbit assignments; 1848 below half; 120 pass the old pointwise bound; 0 pass propagation.
+24-element mixed bin: weights 7/2 and 17/4; Hasse mask [40, 41, 42, 43, 44, 45, 46, 47, 56, 57, 58, 59, 60, 61, 62, 63]
+d=64: both mixed-bin derivative remainders divisible by 2d: False
+d=128: both mixed-bin derivative remainders divisible by 2d: True
+128 control at m=1089: integral coefficients divisible by 1+i; exact FF*=139392; sizes 48,48,32.
+First slice Gaussian coefficient 99+99i exceeds the primitive-character trace bound 4.
+Two-prime census at 64 through 10^7: 116 with a descent; only 3 descends at [69696, 627264, 5645376]

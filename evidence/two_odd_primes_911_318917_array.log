@@ -1,0 +1,6 @@
+n = 675277191693534152 both opposite-base valuations exactly 2; neither dyadic base exceptional
+column bounds pass; ord_318917(911) is divisible by four
+s=5, P=20771, e=f=2: escapes the theorem; violates P <= 400
+embedded 911-term support: weight 456; 910 off-peak overlaps all 228
+control factors: dyadic norm 8; cross terms vanish mod 8; 2DD* vanishes mod 8
+217800 high and low block sizes: 8800 2200 capacity: 96800/9

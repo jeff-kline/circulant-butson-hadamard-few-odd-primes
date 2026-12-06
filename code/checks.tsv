@@ -1,0 +1,29 @@
+# script	arguments	pinned log	what it checks
+pq_exhaust.py	2 3 4 5 6 7 8 9 10	pq_exhaust.log	exhaustive count of perfect quaternary sequences of lengths 2 to 10
+butson_2m_search.py		butson_2m_search.log	circulant BH(n,h) rows at small n and h=4,8
+array12_search.py		array12_search.log	perfect quaternary arrays on abelian groups of order 4, 8 and 12
+two-prime-check.py		two-prime-check.log	local ring E at 1+i: spectra and the length-4 example
+single-prime-uniform-check.py		single-prime-uniform-check.log	residues of 2^(p-1) modulo p^2 for the one-prime bound
+mixed-eight-energy-check.py		mixed-eight-energy-check.log	descent, mass and capacity at two-prime lengths with 2-part 8
+higher-two-prime-check.py		higher-two-prime-check.log	two-prime candidates at 2-part 16 and above
+dyadic64-column-check.py		dyadic64-column-check.log	orbit assignments at 2-part 64 and the 128 control
+bounded-entry-all-a-check.py		bounded-entry-all-a-check.log	bounded-entry contrasts and the q=1093 control; Theorem 3(v) sieve over 62226 primes q<=10^7, with Wieferich control
+largest_prime_8m.py		largest_prime_8m.log	the 22 lengths 8m below 10^7 left by Theorem 4
+known_wieferich_pairs.py		known_wieferich_pairs.log	known Wieferich pairs against Corollary 7.1
+one_way_check.py		one_way_check.log	certificates for Proposition 7.2 (trace gap, small exponents)
+coset_count_census.py	1000000	coset_count_census-1e6.log	coset-count criterion on two-prime lengths up to 10^6
+perfect_length8_local_factors.py		perfect_length8_local_factors.log	Section 9 item 1: two local factors at 2-part 8 give a perfect sequence of length 8
+rational_row_1800_denominator.py		rational_row_1800_denominator.log	Section 9 item 2: rational row of norm 1800 with an 11-adic denominator
+rational_row_97_17_joint_sylow.py		rational_row_97_17_joint_sylow.log	Section 9 item 2: joint Sylow data at 8*97^10*17^50
+cw121_81_slice_energy.py		cw121_81_slice_energy.log	Section 9 item 6: slice energies of the weighing-matrix rows (t=3)
+cw121_81_orbit_valuations.py		cw121_81_orbit_valuations.log	Section 9 item 6: orbit valuations of CW(121,81)
+two_odd_primes_911_318917_array.py		two_odd_primes_911_318917_array.log	Section 9 item 7 and Remark 7.3: ingredients of the 911/318917 control
+coset_intervals_217800.py		coset_intervals_217800.log	Section 9 item 8: coset-count intervals at 217800
+screens_352800_to_871200.py		screens_352800_to_871200.log	Section 9 item 9: screens at 352800, 435600, 705600, 871200
+quaternary_survivors_check.py		quaternary_survivors_check.log	Proposition 8.2: orders and energies at 705600 (and 435600); 352800 bins
+survivor_families_check.py		survivor_families_check.log	Propositions 8.2 and 8.6: descents and energy ratios over a range of exponents
+common_row_352800_check.py		common_row_352800_check.log	Proposition 8.2 (a=5): orders, carrier sizes, sign bounds, margins at 352800
+eleven_coset_check.py		eleven_coset_check.log	Lemma 8.3, Propositions 8.5-8.6: orders, trace bound, binomial minors, phase determinant, ratios
+status_table_counts.py		status_table_counts.log	Table 1 counts; Theorem 3 conditions for Corollary 8.9; 608400 and 853776
+prime_pair_911_check.py		prime_pair_911_check.log	Proposition 8.11: hypotheses and trace inequality at 8*911^2*318917^2
+radical_supports_check.py		radical_supports_check.log	Lemma 8.7, Corollary 8.8: the 31 supports R<=790, their descent certificates, 135 lengths <= 10^7

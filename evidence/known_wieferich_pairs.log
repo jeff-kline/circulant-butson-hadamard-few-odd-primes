@@ -1,0 +1,15 @@
+3 11 v_s(P-1)= 0 cofactor 10 needs e=v+1>=2 and P<=16*s^e: False
+3 1006003 v_s(P-1)= 2 cofactor 111778 needs e=v+1>=2 and P<=16*s^e: False
+5 20771 v_s(P-1)= 1 cofactor 4154 needs e=v+1>=2 and P<=16*s^e: False
+5 40487 v_s(P-1)= 0 cofactor 40486 needs e=v+1>=2 and P<=16*s^e: False
+5 53471161 v_s(P-1)= 1 cofactor 10694232 needs e=v+1>=2 and P<=16*s^e: False
+5 1645333507 v_s(P-1)= 0 cofactor 1645333506 needs e=v+1>=2 and P<=16*s^e: False
+5 6692367337 v_s(P-1)= 0 cofactor 6692367336 needs e=v+1>=2 and P<=16*s^e: False
+5 188748146801 v_s(P-1)= 2 cofactor 7549925872 needs e=v+1>=2 and P<=16*s^e: False
+7 491531 v_s(P-1)= 0 cofactor 491530 needs e=v+1>=2 and P<=16*s^e: False
+5 1645333507 max e: 2 max f: 2 mod4: 1 3 column P<=16 s^e: False column s<=16P^f: True
+5 188748146801 max e: 2 max f: 2 mod4: 1 1 column P<=16 s^e: False column s<=16P^f: True
+3 1006003 max e: 2 max f: 2 mod4: 3 3 column P<=16 s^e: False column s<=16P^f: True
+83 4871 max e: 2 max f: 2 mod4: 3 3 column P<=16 s^e: True column s<=16P^f: True
+2903 18787 max e: 2 max f: 2 mod4: 3 3 column P<=16 s^e: True column s<=16P^f: True
+911 318917 max e: 2 max f: 2 mod4: 3 1 column P<=16 s^e: True column s<=16P^f: True

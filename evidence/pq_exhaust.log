@@ -1,0 +1,9 @@
+n=2: 4 sequences, perfect: 2
+n=3: 16 sequences, perfect: 0
+n=4: 64 sequences, perfect: 8
+n=5: 256 sequences, perfect: 0
+n=6: 1024 sequences, perfect: 0
+n=7: 4096 sequences, perfect: 0
+n=8: 16384 sequences, perfect: 32
+n=9: 65536 sequences, perfect: 0
+n=10: 262144 sequences, perfect: 0

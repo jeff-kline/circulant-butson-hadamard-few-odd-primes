@@ -1,0 +1,10 @@
+n=2 h=4: 2 circulant BH rows with a_0=1; example exponents [0, 1]
+n=2 h=8: 2 circulant BH rows with a_0=1; example exponents [0, 2]
+n=4 h=8: 16 circulant BH rows with a_0=1; example exponents [0, 4, 0, 0]
+n=8 h=4: 32 circulant BH rows with a_0=1; example exponents [0, 1, 2, 0, 2, 1, 0, 0]
+n=6 h=4: 0 circulant BH rows with a_0=1; example exponents None
+n=6 h=8: 0 circulant BH rows with a_0=1; example exponents None
+n=6 h=16: 0 circulant BH rows with a_0=1; example exponents None
+n=8 h=8: 64 circulant BH rows with a_0=1; example exponents [0, 2, 4, 0, 4, 2, 0, 0]
+n=10 h=4: 0 circulant BH rows with a_0=1; example exponents None
+n=10 h=8: 0 circulant BH rows with a_0=1; example exponents None

@@ -1,0 +1,5 @@
+family A: 108 lengths, 2 and 7 descend, ratio 8/5
+family A boundary a=4: 2 descends = False
+family A boundary a=5: 2 descends = False
+family B: 63 lengths, each with a descent of index 9, 15 or 33 and ratio 4M/33 > 1
+family B at (2,2,2): 5 descends = False ; 11 descends = False

@@ -1,0 +1,6 @@
+435600: 3 descends; high bin <=88/9; mixed-bin demand exceeds capacity
+400 x 17424 = 2640^2; disjoint energy >=880^2 = 774400
+705600: top 2 orders (before, after) = [(1680, 840), (336, 168), (24, 12)]
+705600: top 7 orders (before, after) = [(420, 60), (1680, 240), (336, 48)]
+joint index 14: required energy / available energy = 8/5
+352800: high/high bins have size 8; both mixed classes avoid those four bins

@@ -1,0 +1,5 @@
+All 32 character classes have squared modulus 1800.
+At k=1 the 3-edge has a simple pole above 5 and the 5-edge a simple pole above 3.
+All 1800 coefficients are Gaussian rational, integral at 2,3,5 and odd at 1+i.
+At dyadic index 0 and nonzero 3,5 indices both projected coordinates have 11-valuation -1.
+Global integrality and quaternary fiber lifting both fail for this explicit witness.

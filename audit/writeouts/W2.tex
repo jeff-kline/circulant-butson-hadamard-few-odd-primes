@@ -1,0 +1,101 @@
+% W2 write-outs for paper/main.tex. One block per task. Each block names the
+% \review marker it replaces. New labels: lem:jointdescent, rem:lowerlevel.
+% Checks: audit/writeouts/W2-code/check_w2.py, log check_w2.log (0 failures).
+
+% ======================================================================
+% TASK 4 (placed first because Tasks 3 and 5 cite it).
+% Insert after Lemma~\ref{lem:descent} and its following paragraph
+% ("When $X=\chi(h)$ ... carries $\chi$."), before Lemma~\ref{lem:parseval}.
+% It replaces the marker after Case (ii):
+%   \review{The joint $\{3,5\}$ descent (commuting eigenspaces in a joint
+%   power basis) is not yet checked by the coordinator; source
+%   fable-extension/README.md \S A.3.}
+% Also correct one sentence in the proof of Lemma~\ref{lem:descent}:
+%   OLD: The exponent sum $\sum_{s<\ell}(1+n/\ell)^s$ is congruent to $\ell$
+%        modulo $n$, which forces $\varepsilon^\ell=1$.
+%   NEW: The exponent sum $\sum_{s<\ell}(1+n/\ell)^s$ is congruent to $\ell$
+%        modulo $n$ for odd $\ell$, and to $2(1+n/4)$ for $\ell=2$, where
+%        $1+n/4$ is prime to $n$ because $8\mid n$; either way
+%        $\varepsilon^\ell=1$.
+% ----------------------------------------------------------------------
+
+\begin{remark}\label{rem:lowerlevel}
+The proof of Lemma~\ref{lem:descent} uses only that $X$ is integral and that $X\overline X$ is an integer whose prime factors divide the level. So the lemma holds for $X\in\Z[\zeta_{n'}]$ with $X\overline X=n$, where $n'\mid n$ has the same prime factors as $n$ and $\ell$ descends in $n'$. In particular a value obtained by descent can be descended again, at a prime that descends at the new level, and keeps the norm $n$.
+\end{remark}
+
+\begin{lemma}[Joint descent]\label{lem:jointdescent}
+Let $\ell_1,\dots,\ell_k$ be distinct primes, each descending in $n$, and $M=\ell_1\cdots\ell_k$. If $X\in\Z[\zeta_n]$ and $X\overline X=n$, then $X=\zeta_n^rY$ with $Y\in\Z[\zeta_{n/M}]$, for exactly one $r\bmod M$; and $Y\overline Y=n$.
+\end{lemma}
+
+\begin{proof}
+Each $\ell_i$ divides $n/M$, because $\ell_i^2\mid n$. Hence $[\Q(\zeta_n):\Q(\zeta_{n/M})]=\varphi(n)/\varphi(n/M)=M$, so $T^M-\zeta_n^M$ is the minimal polynomial of $\zeta_n$ over $\Q(\zeta_{n/M})$, and $1,\zeta_n,\dots,\zeta_n^{M-1}$ is a basis of $\Z[\zeta_n]$ over $\Z[\zeta_{n/M}]$. Write $X=\sum_{r<M}\zeta_n^rY_r$. Let $\sigma_i$ be $\zeta_n\mapsto\zeta_n^{1+n/\ell_i}$. It fixes $\zeta_n^M$, hence every $Y_r$, and $\sigma_i(\zeta_n^r)=\omega_i^r\zeta_n^r$ with $\omega_i=\zeta_n^{n/\ell_i}$ of order $\ell_i$. By Lemma~\ref{lem:descent}, $\sigma_iX=\varepsilon_iX$ with $\varepsilon_i\in\mu_{\ell_i}\subset\Q(\zeta_{n/M})$. Comparing coefficients gives $(\omega_i^r-\varepsilon_i)Y_r=0$ for every $r$ and $i$. So $Y_r\ne0$ forces $\omega_i^r=\varepsilon_i$ for every $i$, which fixes $r$ modulo each $\ell_i$, hence modulo $M$. Since $X\ne0$, exactly one $Y_r$ is nonzero, and $Y_r\overline{Y_r}=X\overline X=n$.
+\end{proof}
+
+When $X=\sum_jh_j\zeta_n^j$ is the value of a row $h$ at a faithful character, $Y_r=\sum_mh_{r+Mm}\zeta_{n/M}^m$ is the value of the restriction of $h$ to the coset $r+\langle g^M\rangle$, translated to $H=\langle g^M\rangle$, at a faithful character of $H$. If $4\mid n/M$ and $h$ is quaternary, the conjugates of $Y_r$ over $\Q(i)$ are the values of the same translated row at $\varphi(n/M)/2$ distinct faithful characters of $H$, all of squared modulus $n$; Parseval on $H$ then gives
+\begin{equation}\label{eq:jointcount}
+  \frac{n\,\varphi(n/M)}2\le\Bigl(\frac nM\Bigr)^2 .
+\end{equation}
+
+% ----------------------------------------------------------------------
+% TASK 4, in Case (ii). Replace the last sentence of the Case (ii)
+% paragraph ("For $q=3$, both $3$ and $5$ descend; ... that is $2\le1$.")
+% by the following, and delete the \review marker that follows the paragraph.
+% ----------------------------------------------------------------------
+
+For $q=3$, the prime $3$ also descends: the order of $2$ modulo $3^f5^e$ is the least common multiple of $2\cdot3^{f-1}$ and $4\cdot5^{e-1}$, and the order of $5$ modulo $2^a3^f$ is that of a power of $2$ and $2\cdot3^{f-1}$ (as $5^2\not\equiv1\pmod9$); both lose a factor $3$ modulo $n_\ell/3$. By Lemma~\ref{lem:jointdescent} with $M=15$, a faithful value is carried by one coset of index $15$. With $h_0=n/15=2^a3^{f-1}5^{e-1}$ we have $\varphi(h_0)/h_0=4/15$, so the left side of \eqref{eq:jointcount} is $2h_0^2$: that is, $2\le1$.
+
+% ======================================================================
+% TASK 1. Replaces, in the proof of Theorem~\ref{th:twoprime}:
+%   \emph{$a=3$.} \review{Insert the $d=8$ argument: ... source
+%   mixed-eight-energy.md.}
+% ----------------------------------------------------------------------
+
+\emph{$a=3$.} By Lemma~\ref{lem:quarter} the coset that carries $k=1$ also carries $3,5,7$, so $|S_r|\ge4=d/2$, against $|S_r|<d/2$. Explicitly, \eqref{eq:capacity} with $|S_r|=4$, $d=8$ and $u=q^f$ reads $1-1/q\le8/9$, so $q\le9$. (In Lemma~\ref{lem:parseval}, $\mathcal T$ consists of the $4\,\varphi(3^{e-1})\,\varphi(q^f)$ characters $(k,\alpha|_H,\beta)$ with $k$ odd.)
+
+% ======================================================================
+% TASK 2. Replaces, in the proof of Theorem~\ref{th:twoprime}:
+%   \emph{$a=3$, both primes $\equiv3\pmod4$.} \review{Insert the
+%   compression argument with $d_0=4r^j$ from mixed-eight-energy.md
+%   (quadratic reciprocity orientation).}
+% ----------------------------------------------------------------------
+
+\emph{$a=3$, both primes $\equiv3\pmod4$.} No descent is used. By quadratic reciprocity $\bigl(\frac pq\bigr)\bigl(\frac qp\bigr)=-1$, so we may label the two primes $s,r$ with $s$ a quadratic nonresidue modulo $r$; put $E=v_s(n)$ and $j=v_r(n)$. Since $r\equiv3\pmod4$, the order of $s$ modulo $r$ divides $r-1=2\cdot\mathrm{odd}$ and is even, and its order modulo $r^j$ is that times a power of $r$; so it is $2t$ with $t$ odd. As $-1$ is the only element of order $2$ in the cyclic group $(\Z/r^j)^\times$, $s^t\equiv-1\pmod{r^j}$, and $s^t\equiv-1\pmod4$ because $t$ is odd. Put $d_0=4r^j$ and $D=n/s^E=8r^j$, and project $C_D$ onto $C_{d_0}$ by summing fibres of size $D/d_0=2$. At a character $(\kappa,\eta)$ of $C_{d_0}\times C_{s^E}$ with $\eta$ primitive, the value $X$ of the projected row is a character value of $h$, so $|X|^2=n$. The decomposition group of $s$ in $\Q(\zeta_{d_0s^E})$ consists of the classes congruent to a power of $s$ modulo $d_0$, so it contains complex conjugation, which therefore fixes every prime above $s$; hence $v(X)=E/2$ with $v(s)=1$. The field $\Q(\zeta_{d_0})$ is unramified at $s$, so the proof of Lemma~\ref{lem:column} shows that every fibre difference of the projected row along $C_{s^E}\to C_{s^{E-1}}$ is divisible by $s^{E/2}$; inversion over $C_{d_0}$ is harmless since $s\nmid d_0$. Here $E$ is even, because $s\equiv3\pmod4$ is inert in $\Z[i]$ and the principal value has norm $n$. Some difference is nonzero, since otherwise every value at primitive $\eta$ vanishes, and it is divisible by $\pi$, since its two terms are sums of two elements of $\mu_4$. Its Gaussian $\ell^1$ norm is therefore at least $2s^{E/2}\ge6$ and at most $2D/d_0=4$. The argument uses $p,q$ only through the labels $s,r$, so it covers every $e,f\ge2$ and either order of the primes. For example, at $8712=8\cdot3^2\cdot11^2$ we have $s=11$, $r=3$, $11^3\equiv-1\pmod{36}$, and the bound reads $11\le2$.
+
+% ======================================================================
+% TASK 3. Replaces the paragraph \emph{Case (v).} in the proof of
+% Theorem~\ref{th:twoprime}, and deletes the marker after the proof:
+%   \review{Case (v): write out the dyadic-step failure conditions
+%   (bounded-entry-all-a.md \S5).}
+% The marker in the introduction (after Theorem~\ref{th:twoprime}) can be
+% deleted: the statement with $q^2$ is what is proved (see W2-notes.md).
+% ----------------------------------------------------------------------
+
+\emph{Case (v).} Let $p=3$ descend. If $a\le6$, case (iii) applies, and if $q\in\{5,7\}$, then $q$ descends and case (ii) applies; so let $a\ge7$ and $q\ge11$.
+
+\emph{Descent at $q$.} The orders of $2$ modulo $n_2=3^eq^f$ and of $3$ modulo $n_3=2^aq^f$ are the least common multiples of $\ord_{q^f}(2)$ with $2\cdot3^{e-1}$, and of $\ord_{q^f}(3)$ with $2^{a-2}$; the second entries have no factor $q$. For $b\in\{2,3\}$ let $w=v_q(b^{q-1}-1)\ge1$; then $\ord_{q^j}(b)=\ord_q(b)\,q^{\max(0,j-w)}$. So $b$ is moved at $q$ exactly when $f\le w$, that is, when $q^f\mid b^{q-1}-1$. Hence $q$ descends unless $q^f$ divides $2^{q-1}-1$ or $3^{q-1}-1$. If $q^2$ divides neither, then $q$ descends, since $f\ge2$, and case (ii) applies.
+
+\emph{Descent at $2$.} Since $\ord_{2^a}(3)=2^{a-2}$ and $\ord_{2^{a-1}}(3)=2^{a-3}$, the prime $3$ is moved at $2$ exactly when $2^{a-2}$ divides $\ord_{q^f}(3)$, which divides $q^{f-1}(q-1)$; this needs $q\equiv1\pmod{2^{a-2}}$. The order of $q$ modulo $3^e$ divides $2\cdot3^{e-1}$, so its $2$-part is at most $2$. If $q\equiv1\pmod4$ and $t=v_2(q-1)\le a-2$, then $\ord_{2^j}(q)=2^{\max(0,j-t)}$ grows from $2^{a-1-t}$ to $2^{a-t}\ge4$ between $j=a-1$ and $j=a$, so $q$ is fixed at $2$. If $q\equiv3\pmod4$ and $t=v_2(q+1)\le a-2$, then $\ord_{2^j}(q)=2^{\max(1,j-t)}$ grows in the same way. So if $2$ does not descend, then $q\equiv1\pmod{2^{a-2}}$ or $q\equiv-1\pmod{2^{a-1}}$.
+
+\emph{Both steps.} If $2$ also descends, Lemma~\ref{lem:jointdescent} with $M=6$ puts a faithful value on one coset of index $6$. With $h=n/6$, the $\varphi(h)/2$ faithful conjugates contribute $n\varphi(h)/2=(1-1/q)h^2$, and, as in the proof of Lemma~\ref{lem:parseval}, the characters trivial on the order-$3$ subgroup of the coset's group contribute at least $h^2/9$, since the projected coefficients are sums of three elements of $\mu_4$. The total exceeds $h^2$ for $q>9$.
+
+\emph{The sieve.} So if $3$ descends, $a\ge7$ and no case applies, then $q^2$ divides $2^{q-1}-1$ or $3^{q-1}-1$, and $q\equiv1\pmod{32}$ or $q\equiv-1\pmod{64}$. An exact sieve over the $62{,}226$ primes $11\le q\le10^7$ in these classes finds none with $q^2\mid2^{q-1}-1$ or $q^2\mid3^{q-1}-1$. As a control, the same test finds the Wieferich primes $1093,3511$ (base $2$) and $11,1006003$ (base $3$) below $10^7$; their residues modulo $64$ are $5,55,11,51$.
+
+% ======================================================================
+% TASK 5. Replaces, before Lemma~\ref{lem:smallmean}:
+%   We give the case $a=b=c=2$; the other exponents reduce to descent
+%   bounds \review{family.md: check the descent claims for $a\ge3$,
+%   $c\ge3$, and $b\ge3$}. Two lemmas about the field
+%   $K=\Q(i,\zeta_3,\zeta_{11})$ are used.
+% Here a,b,c are the exponents of 3,5,11 (not the 2-adic exponent of
+% Section~\ref{sec:cosets}); the 2-part is d=8.
+% ----------------------------------------------------------------------
+
+Write $n=8\cdot3^a5^b11^c$. We first dispose of $(a,b,c)\ne(2,2,2)$, using in each case a prime that descends.
+
+\emph{$c\ge3$.} The orders of $2$ and $5$ modulo $11$ are $10$ and $5$, and $2^{10},5^5\not\equiv1\pmod{121}$, so their orders modulo $11^j$ grow by $11$ at every level. The order of $3$ modulo $11$ is $5$ and $v_{11}(3^5-1)=2$, so $\ord_{11^j}(3)=5\cdot11^{j-2}$ for $j\ge2$, which grows from $j=c-1$ to $j=c$ because $c\ge3$. The orders modulo $8$, $3^a$ and $5^b$ divide $2$, $2\cdot3^{a-1}$ and $4\cdot5^{b-1}$, which are prime to $11$. So $11$ descends. By Lemma~\ref{lem:quarter} the coset carrying $k=1$ carries all four odd frequencies, and \eqref{eq:capacity} with $p=11$, $u=3^a5^b$ would need $10\cdot\frac8{15}\cdot\frac12=\frac83\le\frac{120}{121}$.
+
+\emph{$a\ge3$.} The orders of $2,5,11$ modulo $3$ are $2$, and $4,25,121\not\equiv1\pmod9$, so their orders modulo $3^j$ are $2\cdot3^{j-1}$. Their orders modulo $8$, $5^b$ and $11^c$ divide $2$, $4\cdot5^{b-1}$ and $10\cdot11^{c-1}$, which are prime to $3$. So $3$ descends in $n$ and, since $a-1\ge2$, in $n/3$. Two steps (Lemma~\ref{lem:descent} and Remark~\ref{rem:lowerlevel}) put a faithful value, with norm $n$, on one coset of index $9$. Its conjugates over $\Q(i)$ give $n\varphi(h)/2\le h^2$ with $h=n/9=8\cdot3^{a-2}5^b11^c$; but $\varphi(h)/h=\frac8{33}$, so the left side is $\frac{12}{11}h^2$.
+
+\emph{$b\ge3$.} The orders of $2$ and $3$ modulo $5$ are $4$, and $2^4,3^4\not\equiv1\pmod{25}$, so their orders modulo $5^j$ are $4\cdot5^{j-1}$. Since $v_5(11-1)=1$, $\ord_{5^j}(11)=5^{j-1}$. The orders modulo $8$ and $3^a$ are prime to $5$, while $\ord_{11^c}(2)=10\cdot11^{c-1}$ and $\ord_{11^c}(3)=5\cdot11^{\max(0,c-2)}$ contain $5$ exactly once. So the $5$-part of the relevant order is $5^{b-1}$ modulo $n_\ell$ and at most $5^{\max(1,b-2)}$ modulo $n_\ell/5$ for $\ell=2,3,11$, and $5$ descends because $b\ge3$. As for $c\ge3$, \eqref{eq:capacity} with $p=5$, $u=3^a11^c$ would need $4\cdot\frac{20}{33}\cdot\frac12=\frac{40}{33}\le\frac{24}{25}$.
+
+At $a=b=c=2$ none of these is available: $3^5\equiv1\pmod{121}$ moves $3$ at $11$, the factor $5$ in $\ord_{121}(2)=110$ masks the growth of the order of $2$ from $5$ to $25$, and one step at $3$ passes \eqref{eq:capacity}, since $2\cdot\frac45\cdot\frac{10}{11}\cdot\frac12=\frac8{11}\le\frac89$. Two lemmas about the field $K=\Q(i,\zeta_3,\zeta_{11})$ are used for this case.

@@ -1,0 +1,7 @@
+139392: descending primes 2 and 3; dyadic order pairs [(160, 80), (96, 48)]; 2^165 = -1 modulo 1089.
+q=1093 control: top 3 descends, top q fails at 2 for e=f=2, all a>=2.
+Quaternary control: all five dyadic orbit supports checked at d=128; Thue–Morse valuation 9/2-2/d.
+Global flat control: quadratic trace -68819045, norm 2^52; exact Gauss autocorrelations.
+a=7+52k: the same nonzero folded contrast has v_2=7/2; coefficient formulas checked at k=1,2,9.
+control: Wieferich primes to bases 2, 3 below 10000000: {2: [1093, 3511], 3: [11, 1006003]}; residues mod 64: [5, 55, 11, 51]
+q<=10000000: 62226 primes in the necessary residue classes; simultaneous candidates [].

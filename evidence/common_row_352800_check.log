@@ -1,0 +1,5 @@
+7 descends; normalized per-frequency energies HH, HL, LH, LL: 1/10 1/40 1/20 1/80
+Passing nonempty masks by cardinality: [(8, 4), (16, 22), (20, 48), (24, 28), (28, 8), (32, 1)]
+Possible cardinality partitions: [(32,), (8, 24), (16, 16), (8, 8, 16), (8, 8, 8, 8)]
+Least joint cost on an HH residue: 481/480; excess: 1/480
+Three remaining residues: capacity 216/80; demand 224/80

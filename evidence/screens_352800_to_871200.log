@@ -1,0 +1,9 @@
+Five-cycle four-row determinant: -11
+217800: 3-step good; top 11 bad only at 3; 8800+2200 exceeds the 3-coset capacity.
+217800: principal norm 9; final spectral demand 3484800 capacity 1742400
+176400: five frequencies cost 635040000 capacity 635040000
+Prime-power lifting valuations in both family arguments checked.
+Owner's coset-count screen (exact): 304 candidates, 239 excluded, 65 survivors.
+Odd primes among the 65: [3, 5, 7, 11]
+Further screens on the 65: {'8m through 10^7 (425 earlier + 217800)': 17, 'simultaneous 3,5 descent; A0 gives 8>4': 32, 'two odd primes at 16 with descent': 2, 'dyadic self-conjugacy gives a<=4': 7, '16-family in sixteen.md': 2, 'same 16-quartet bound at 7': 1}
+Unremoved by this specific list of screens: [352800, 435600, 705600, 871200]
