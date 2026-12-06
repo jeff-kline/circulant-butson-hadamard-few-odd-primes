@@ -44,7 +44,7 @@ The conjecture remains open in general. The open lengths include $8p^eq^f$ with 
 | Corollary 8.8, odd primes with product at most 790 | Proved on paper, with a certified computation |
 | Corollary 8.9, every $n\le 10^7$ | Proved on paper, with a certified computation |
 | Examples in Section 9 | Computation, except the 911/318917 values, which are proved by hand |
-| Lemma 3.2 and Steps 1–2 of Theorem 2(a) | Also formalized in Lean 4 ([repository](https://github.com/jeff-kline/circulant-butson-hadamard-few-odd-primes-lean), commit `323f7ee`); Theorem 2 itself is not yet formalized |
+| Lemma 3.2 and Steps 1–2 of Theorem 2(a) | Also formalized in Lean 4 in [`lean/`](lean/); Theorem 2 itself is not yet formalized |
 
 Run `make paper` to rebuild the paper. Run `make verify PY=/path/to/python` to rerun every script listed in `code/checks.tsv` and compare it byte for byte with `evidence/`. This needs Python 3.9 or later with the packages in `code/requirements.txt`, and takes under two minutes on one core. AI assisted the derivations, checks and exposition under the author's direction. The checks are process-separated AI reviews, not peer review.
 

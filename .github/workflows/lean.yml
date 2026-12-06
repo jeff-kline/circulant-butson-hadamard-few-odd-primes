@@ -1,0 +1,57 @@
+# Lean build for the formalization in lean/.
+#
+# Cost controls:
+#   - runs only on pushes to `main` that touch Lean inputs, plus manual reruns;
+#   - a newer push cancels a superseded run;
+#   - builds a named target (CBH by default), never upstream's default targets;
+#   - no GitHub cache of .lake (it would save Mathlib and fill the runner disk);
+#   - job timeout about six times the measured run (4.5 min on 2026-12-06).
+
+name: lean
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean/CBH/**"
+      - "lean/CBH.lean"
+      - "lean/OAI/**"
+      - "lean/lakefile.lean"
+      - "lean/lake-manifest.json"
+      - "lean/lean-toolchain"
+      - ".github/workflows/lean.yml"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Lake target: CBH (new work) or OAI (all vendored upstream files)"
+        required: false
+        default: "CBH"
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+          build-args: ${{ inputs.target || 'CBH' }}
+          use-github-cache: "false"
+
+      # The main statements of Theorem 2 still end in `sorry`; this step lists them.
+      - name: Report remaining gaps
+        if: always()
+        run: grep -rn --include='*.lean' -E '\bsorry\b|\badmit\b|native_decide' lean/CBH || echo "no gaps"

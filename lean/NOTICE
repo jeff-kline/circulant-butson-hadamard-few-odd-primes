@@ -1,0 +1,19 @@
+This directory contains files from openai/math, used under the Apache License,
+Version 2.0. A copy of that license is in LICENSES/Apache-2.0-openai-math.txt.
+
+Source:   https://github.com/openai/math
+Commit:   fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb
+Files:    lean/OAI/LinearAlgebra/CirculantHadamard.lean
+          lean/OAI/LinearAlgebra/CirculantHadamard/*.lean   (68 files)
+Copied to: OAI/LinearAlgebra/CirculantHadamard.lean
+           OAI/LinearAlgebra/CirculantHadamard/*.lean
+
+The vendored files are unmodified. Each one has the same git blob hash as the
+file at the commit above (checked with `git hash-object` against the GitHub
+contents API on 2026-12-06). They are the formalization by the OpenAI team of
+their proof of the circulant Hadamard conjecture: no real circulant Hadamard
+matrix has order greater than 4.
+
+The files under CBH/ are new work for the paper "Circulant Butson Hadamard
+matrices BH(n,4) with few odd prime factors" by Jeffery Kline. They import the
+vendored files and are also released under Apache-2.0.
